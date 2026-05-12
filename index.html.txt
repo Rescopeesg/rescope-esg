@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rescope ESG Solutions | Corporate Asset Recovery & Scope 3 Mitigation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0B192C',
+                            emerald: '#10B981',
+                            teal: '#0D9488',
+                            gray: '#1F2937',
+                            light: '#F9FAFB'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-light text-brand-gray font-sans antialiased">
+
+    <header class="sticky top-0 z-50 bg-brand-dark/95 backdrop-blur border-b border-gray-800 py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <span class="text-2xl font-black tracking-wider text-white">RE<span class="text-brand-emerald">SCOPE</span></span>
+            <span class="text-xs bg-brand-emerald/10 text-brand-emerald border border-brand-emerald/20 px-2 py-0.5 rounded-full font-semibold uppercase tracking-widest hidden sm:inline-block">ESG</span>
+        </div>
+        <nav class="hidden md:flex space-x-8 text-gray-300 font-medium text-sm">
+            <a href="#problem" class="hover:text-brand-emerald transition-colors">The Problem</a>
+            <a href="#solution" class="hover:text-brand-emerald transition-colors">Our Solution</a>
+            <a href="#process" class="hover:text-brand-emerald transition-colors">How It Works</a>
+        </nav>
+        <a href="#audit-form" class="bg-brand-emerald hover:bg-brand-teal text-brand-dark font-bold px-5 py-2.5 rounded-lg transition-all transform hover:-translate-y-0.5 text-sm shadow-lg shadow-brand-emerald/20">
+            Get Free Carbon Audit
+        </a>
+    </header>
+
+    <section class="relative bg-brand-dark text-white py-20 md:py-32 px-6 md:px-12 overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <span class="inline-block bg-brand-emerald/10 text-brand-emerald border border-brand-emerald/20 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-6">
+                SEBI BRSR Compliance & Asset Recovery
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-none mb-6">
+                Turn Corporate Asset Surplus <br class="hidden md:inline">
+                Into <span class="text-brand-emerald">Verified ESG Offsets</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-10 leading-relaxed">
+                We help India’s leading enterprises eliminate office decommissioning costs, meet strict landfill-diversion targets, and secure audited Scope 3 carbon metrics.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#audit-form" class="w-full sm:w-auto bg-brand-emerald hover:bg-brand-teal text-brand-dark font-bold text-lg px-8 py-4 rounded-xl transition-all shadow-xl shadow-brand-emerald/10">
+                    Request Carbon Audit
+                </a>
+                <a href="#process" class="w-full sm:w-auto border border-gray-600 hover:border-brand-emerald hover:text-brand-emerald text-white font-semibold text-lg px-8 py-4 rounded-xl transition-all">
+                    Explore Our Process
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="problem" class="py-20 px-6 md:px-12 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight">The Modern Corporate Dilemma</h2>
+            <p class="text-gray-500 mt-4 max-w-2xl mx-auto">Traditional office clearance is financially wasteful and legally risky under modern ESG frameworks.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center text-red-500 mb-6 font-bold text-xl">₹</div>
+                <h3 class="text-xl font-bold mb-3">High Direct Costs</h3>
+                <p class="text-gray-500 leading-relaxed">Companies pay heavy third-party fees to dismantle, transport, and dispose of bulky assets during relocations or hybrid restructuring.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center text-red-500 mb-6 font-bold text-xl">⚠️</div>
+                <h3 class="text-xl font-bold mb-3">BRSR & Scope 3 Risks</h3>
+                <p class="text-gray-500 leading-relaxed">Scrapping infrastructure registers as "waste directed to disposal," hurting your SEBI compliance scores and increasing emission metrics.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center text-red-500 mb-6 font-bold text-xl">📉</div>
+                <h3 class="text-xl font-bold mb-3">Idle Holding Costs</h3>
+                <p class="text-gray-500 leading-relaxed">Storing decommissioned furniture in commercial warehouses wastes valuable real estate budget on non-performing inventory.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="solution" class="bg-brand-dark text-white py-20 px-6 md:px-12">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-brand-emerald font-bold tracking-widest text-xs uppercase">The Rescope Solution</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-6">A Compliant, Zero-Cost Circular Framework</h2>
+                    <p class="text-gray-300 leading-relaxed mb-6">
+                        Rescope ESG Solutions acts as your certified circularity partner. We completely absorb the logistical burden of asset removal and redirect high-end office infrastructure back into the economic loop.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <span class="text-brand-emerald font-bold">✓</span>
+                            <span class="text-gray-300"><strong class="text-white">Zero-Cost Logistics:</strong> We pay for and execute all packing, haulage, and clearing.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <span class="text-brand-emerald font-bold">✓</span>
+                            <span class="text-gray-300"><strong class="text-white">Carbon Certifications:</strong> Get verified data showing the exact metric tonnes of CO₂e emissions your clearance saved.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <span class="text-brand-emerald font-bold">✓</span>
+                            <span class="text-gray-300"><strong class="text-white">CSR Alignment:</strong> Assets are refurbished and put to use in Tier-2/3 incubators and startups.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-brand-gray/50 p-8 rounded-2xl border border-gray-800">
+                    <h3 class="text-xl font-bold mb-6 text-brand-emerald">The Carbon Credit Math</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center border-b border-gray-800 pb-3">
+                            <span class="text-gray-400">Ergonomic Chair Recovery</span>
+                            <span class="font-bold text-white">~76 kg CO₂e Saved</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-gray-800 pb-3">
+                            <span class="text-gray-400">Modular Workstation Saved</span>
+                            <span class="font-bold text-white">~100 kg CO₂e Saved</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-gray-800 pb-3">
+                            <span class="text-gray-400">Acoustic Pod Recovery</span>
+                            <span class="font-bold text-white">~400 kg CO₂e Saved</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-6 italic">Metrics calculated using industry-standard Environmental Product Declarations (EPD) to match BRSR auditing specifications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-20 px-6 md:px-12 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight">The 3-Step Integration</h2>
+            <p class="text-gray-500 mt-4 max-w-2xl mx-auto">We designed our onboarding process to be rapid, friction-free, and legally secure.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 relative">
+            <div class="text-center">
+                <div class="w-16 h-16 bg-brand-emerald/10 text-brand-emerald rounded-full flex items-center justify-center font-bold text-2xl mx-auto mb-6">1</div>
+                <h3 class="text-xl font-bold mb-2">Evaluate</h3>
+                <p class="text-gray-500 text-sm leading-relaxed px-4">Submit our quick asset inventory form. Our carbon desk estimates your potential landfill diversion metrics within 48 hours.</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 bg-brand-emerald/10 text-brand-emerald rounded-full flex items-center justify-center font-bold text-2xl mx-auto mb-6">2</div>
+                <h3 class="text-xl font-bold mb-2">Recover</h3>
+                <p class="text-gray-500 text-sm leading-relaxed px-4">Our professional, insured logistics crew arrives to completely strip and clear the space according to your timeline.</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 bg-brand-emerald/10 text-brand-emerald rounded-full flex items-center justify-center font-bold text-2xl mx-auto mb-6">3</div>
+                <h3 class="text-xl font-bold mb-2">Certify</h3>
+                <p class="text-gray-500 text-sm leading-relaxed px-4">Receive a comprehensive, auditor-signed Circular Economy Certificate to plug directly into your company’s SEBI BRSR filing.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="audit-form" class="py-20 px-6 md:px-12 bg-gray-100 border-t border-gray-200">
+        <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-3xl shadow-xl">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold">Request a Free Carbon Offset Assessment</h2>
+                <p class="text-gray-500 mt-2">Provide a rough estimate of your assets, and we will do the initial math for you.</p>
+            </div>
+            
+            <form action="#" method="POST" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Full Name</label>
+                        <input type="text" placeholder="e.g. Ramesh Kumar" required class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-emerald focus:border-transparent outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Corporate Email</label>
+                        <input type="email" placeholder="e.g. ramesh@yourcompany.com" required class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-emerald focus:border-transparent outline-none">
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Company Name</label>
+                        <input type="text" placeholder="e.g. Apex Technologies India" required class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-emerald focus:border-transparent outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Primary Location (City)</label>
+                        <input type="text" placeholder="e.g. Bangalore" required class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-emerald focus:border-transparent outline-none">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Rough Estimate of Assets (Chairs, Desks, Pods, etc.)</label>
+                    <textarea rows="4" placeholder="e.g. Approximately 150 task chairs and 80 modular linear workstations needing decommissioning by next month." required class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-emerald focus:border-transparent outline-none"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-brand-emerald hover:bg-brand-teal text-brand-dark font-bold py-4 rounded-xl transition-all shadow-lg shadow-brand-emerald/10 text-lg">
+                    Submit & Generate Carbon Estimate
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark text-gray-400 py-12 px-6 md:px-12 border-t border-gray-800 text-center">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-2">
+                <span class="text-xl font-bold tracking-wider text-white">RE<span class="text-brand-emerald">SCOPE</span></span>
+                <span class="text-xs text-gray-500">© 2026 Rescope ESG Solutions. All rights reserved.</span>
+            </div>
+            <div class="text-sm text-gray-500">
+                Helping Indian Corporations meet compliance goals while safeguarding the environment.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
